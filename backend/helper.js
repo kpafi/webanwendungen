@@ -1,5 +1,3 @@
-// Hilfsfunktionen aus der Vorlage vom Prof, nur die die wir wirklich brauchen
-
 // check if value is undefined
 module.exports.isUndefined = function(val) {
     return (val === undefined);
